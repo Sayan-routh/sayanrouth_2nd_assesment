@@ -1,0 +1,480 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* common css */
+:root{
+    --darkblue:#021C49;
+    --lightblue:#30A8DE;
+    --cardcolor:#2863CA;
+}
+.container{
+    max-width: 1420px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+ul{
+    list-style: none;
+}
+a{
+    display: inline-block;
+    text-decoration: none;
+}
+img{
+    max-width: 100%;
+    width: 100%;
+}
+h1{
+    font-size: 27px;
+    font-weight: 400;
+    letter-spacing: 85%;
+    color: black;
+}
+h2{
+    font-size: 26px;
+    letter-spacing: 15%;
+    font-weight: 400;
+    color: black;
+}
+h3{
+    font-size: 26px;
+    letter-spacing: 15%;
+     font-family: "Lato", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+}
+h4{
+    font-size: 26px;
+    letter-spacing: 15%;
+    color: white;
+     font-family: "Lato", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+}
+h5{
+    font-size: 37px;
+    font-family: "Lato", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: 15%;
+}
+.row{
+    display: flex;
+    flex-wrap: nowrap;
+    margin: 0 -20px;
+}
+.col{
+    padding: 0 20px;
+    overflow: hidden;
+}
+.section_padding{
+    padding:45px 0;
+}
+
+/* Navbar */
+
+.navbar{
+    background-color: var(--darkblue);
+}
+.navlogo{
+    max-width: 163px;
+    margin-left: 5px;
+}
+.navlogo img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+nav{
+    display: flex;
+    align-items: center;
+}
+.navitems{
+    margin-left: 385px;
+}
+.navitems ul{
+    display: flex;
+}
+.navlinks{
+    margin-left: 55px;
+    color: white;
+    font-size: 16px;
+    font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.navbar_btn{
+    margin-left: 40px;
+    padding: 29px 0;
+}
+.nav_btn{
+    background-color: var(--lightblue);
+    color: white;
+    font-size: 16px;
+    font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  padding: 18px 37px 17px 38px;
+  border-radius: 100px;
+}
+
+/* BANNER SECTION */
+.banner{
+    background-image: url(../assets/image\ \(14\).png);
+    background-position: center;
+    min-height: 830px;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.bannerheading{
+    padding-top: 166px;
+    padding-left: 20px;
+    font-family: "Lato", sans-serif;
+  font-style: normal;
+}
+.bannerheading p{
+    font-size: 80px;
+    font-weight: 500;
+    letter-spacing: 15%;
+    color: black;
+    padding-top: 5px;
+}
+.bannerheading span{
+    font-size: 43px;
+    font-weight: 400;
+    letter-spacing: 15%;
+    color: black;
+    /* padding-top: 5px; */
+}
+.banner_btn{
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    padding-top: 32px;
+}
+.first_btn{
+     background-color: var(--lightblue);
+    color: white;
+    font-size: 16px;
+    font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  padding: 18px 37px 17px 38px;
+  border-radius: 100px;
+}
+.second_btn{
+    border: 1px solid black;
+    border-radius: 100px;
+    padding: 18px 43px 17px 38px;
+    margin-left: 17px;
+}
+
+/* ABOUT LAHA */
+.aboutus{
+    background-image: url(../assets/Mask\ group\ \(16\).png);
+    background-repeat: no-repeat;
+    object-position: center;
+    min-height: 942px;
+}
+.abouthead{
+    max-width: 768px;
+    font-family: "Lato", sans-serif;
+    font-style: normal;
+    margin-left: 560px;
+    padding-bottom: 42px;
+}
+.aboutushead{
+    color: white;
+    background-color: var(--darkblue);
+    max-width: 662px;
+    border-radius: 25px;
+    padding-left: 71px;
+    padding-top: 62px;
+    margin-left: 700px;
+}
+.headpara{
+    font-size: 37px;
+    font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+  letter-spacing: 15%;
+  padding-bottom: 16px;
+}
+.about_para1, .about_para2{
+    font-size: 18px;
+     font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+ max-width: 543px;
+ line-height: ;
+}
+.about_para2{
+    padding-top: 10px;
+}
+.about_btn{
+    padding-top: 34px;
+    padding-bottom: 59px;
+}
+.aboutbtn{
+    font-size: 16px;
+    background-color: var(--lightblue);
+    color: white;
+    font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    padding: 18px 40px 17px 40px;
+    border-radius: 100px;
+}
+
+/* SERVICE SECTION */
+
+.service{
+    background-color: var(--darkblue);
+    background-repeat: no-repeat;
+    min-height: 871px;
+}
+.col30{
+    width: 30%;
+}
+.col70{
+    width: 70%;
+}
+.servicecard{
+    background-color: var(--cardcolor);
+    border-radius: 21px;
+    padding-left: 35px;
+    margin-bottom: 30px;
+}
+.service_img{
+    max-width: 52px;
+    padding-bottom: 14px;
+    padding-top: 32px;
+}
+.service_img img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.servicetext p{
+    padding-top: 9px;
+    font-size: 18px;
+     color: white;
+     font-family: "Lato", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 2;
+}
+.service_btn{
+    padding-top: 24px;
+    padding-bottom: 36px;
+}
+.service_btn a{
+    font-size: 16px;
+     color: white;
+     font-family: "Lato", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+}
+.servicetext2{
+    color: white;
+    padding-top: 150px;
+    padding-left: 60px;
+}
+.servicetext2 p{
+    font-size: 37px;
+    letter-spacing: 15%;
+    color: white;
+     font-family: "Lato", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    padding-bottom: 16px;
+}
+.servicetext2 span{
+    font-size: 18px;
+    color: white;
+     font-family: "Lato", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 2;
+    text-align: left;
+}
+.servicebtn2{
+    padding-top: 31px;
+    padding-left:60PX;
+}
+.servicebtn2 a{
+    border: 1px solid white;
+    padding: 18px 43px 17px 38px;
+    border-radius: 100px;
+    color: white;
+    font-family: "Lato", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1;
+}
+
+/* RENIEWS */
+.reviews_heading{
+    color: black;
+    text-align: center;
+    padding-bottom: 50px;
+}
+.reviews_heading p{
+    font-size: 37px;
+     font-family: "Lato", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: 15%;
+    padding-bottom: 13px;
+}
+.col33{
+    width: 33%;
+}
+.reviews_heading span{
+    font-size: 18px;
+    font-family: "Lato", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+}
+.review_card{
+    background-color: white;
+    box-shadow: 0 4px 14px 0;
+    min-height: 376px;
+    max-width: 400px;
+    border-radius: 21px;
+}
+.star{
+    padding-top: 46px;
+    padding-left: 17px;
+}
+.star ul{
+    display: flex;
+}
+.star ul li a{
+    max-width: 24px;
+    margin-left: 15px;
+}
+.star ul li a img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+.review_card p{
+    padding-left: 32px;
+    padding-top: 18px;
+    padding-bottom: 21px;
+    font-size: 18px;
+    font-family: "Lato", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    text-align: left;
+    line-height: 2;
+}
+.profile{
+    display: flex;
+    align-items: center;
+}
+.profile_img{
+    max-width: 39px;
+    margin-left: 32px;
+}
+.profile_name{
+    font-size: 18px;
+    color: black;
+     font-family: "Lato", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    padding-left: 13px;
+}
+.review_btn{
+    padding-top: 74px;
+    display: flex;
+    justify-content: center;
+    padding-top: ;
+}
+.review_btn1{
+    background-color: var(--lightblue);
+    color: white;
+    font-size: 16px;
+    line-height: 1;
+     font-family: "Lato", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    padding: 18px 31px 17px;
+    border-radius: 100px;
+}
+.review_btn2{
+    font-size: 16px;
+    color: black;
+    border: 1px solid black;
+    line-height: 1;
+     font-family: "Lato", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    padding: 18px 35px 17px;
+    border-radius: 100px;
+    margin-left: 29px;
+}
+
+/* BOOKING */
+.bookingimg{
+    background-image: url(../assets/Mask\ group\ \(18\).png);
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 358px;
+    border-radius: 50px;
+}
+.booking_head{
+    color: white;
+    max-width: 775px;
+    margin-left: auto;
+    padding-top: 79px;
+}
+.booking_btn{
+    padding-top: 25px;
+}
+.booking_btn a{
+    border: 1px solid white;
+    border-radius: 100px;
+    color: white;
+    padding: 18px 56px 17px 57px;
+}
+
+/* footer */
+footer{
+    font-family: "Lato", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+}
+.footer{
+    background-color: var(--darkblue);
+}
+.col20{
+    width: 20%;
+    align-items: center;
+}
+.footer_logo{
+    max-width: 301px;
+}
+.footer_logo img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.footercontact p{
+    font-size: 26px;
+    letter-spacing: 15%;
+    color: white;
+}
+.footercontact ul{
+    padding-top: 17px;
+}
+.footercontact ul li a{
+    color: white;
+    font-size: 18px;
+}
